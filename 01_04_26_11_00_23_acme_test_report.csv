@@ -1,0 +1,2 @@
+Scenario,Status,Browser Message
+Successful login with correct credentials,PASSED,Login Successful. Landed on the dashboard

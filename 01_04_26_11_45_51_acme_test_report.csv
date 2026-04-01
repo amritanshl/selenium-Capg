@@ -1,0 +1,3 @@
+Scenario,Status,Browser Message
+Successful login with correct credentials,PASSED,Login Successful. Landed on the dashboard
+Attempt to lgoin with empty fields,PASSED,Brower Message Read: Please fill in this field.
